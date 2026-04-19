@@ -1,0 +1,46 @@
+/* نختار العنصر اللي إله كلاس "box" */
+.box {
+  position: relative; /* العنصر الأساسي بالصفحة */
+  width: 200px;
+  height: 200px;
+  background-color: lightblue;
+  margin: 20px;
+}
+
+/* نضيف محتوى قبل العنصر باستخدام ::before */
+.box::before {
+  content: "قبل: "; /* محتوى إضافي قبل العنصر */
+  position: absolute; /* يتموضع بشكل مطلق */
+  top: -20px; /* فوق العنصر */
+  left: 0;
+  color: darkblue;
+  font-weight: bold;
+}
+
+/* نضيف محتوى بعد العنصر باستخدام ::after */
+.box::after {
+  content: " بعد"; /* محتوى إضافي بعد العنصر */
+  position: absolute;
+  bottom: -20px; /* تحت العنصر */
+  right: 0;
+  color: darkred;
+  font-weight: bold;
+}
+.text {
+  color: black;
+  font-size: 18px;
+}
+
+/* عند التحويم، نغير اللون ونضيف خط تحت */
+.text:hover {
+  color: blue;
+  text-decoration: underline;
+}
+
+/* عند التركيز (مثلاً إذا ضغطنا عليه باستخدام Tab) */
+.text:focus {
+  outline: 2px solid orange;
+}
+.block {
+  display: block;
+}

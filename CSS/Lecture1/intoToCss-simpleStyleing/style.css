@@ -1,0 +1,16 @@
+#first-pargraph {
+  background-color: red;
+}
+.card {
+  /* box-sizing: border-box; */
+  width: 200px;
+  height: 200px;
+  background-color: rgb(109, 97, 97);
+  border: 1px solid black;
+  padding: 20px;
+  opacity: 0.84;
+  /* margin: 0 auto; */
+
+  margin-left: 20px;
+  /* margin-bottom: 20px; */
+}
